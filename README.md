@@ -31,3 +31,10 @@
 ---
 
 *yay is probably still compiling something* 🍒
+
+## 🔧 Projects & interests
+
+🖨️ **3D Printing** — designing a custom PC case and a DIY HOTAS controller  
+🚀 **Worldbuilding** — sci-fi universe centered on the stealth vessel *Nebula-7*  
+🎮 **Gaming** — Minecraft Dungeons build theory & space sims  
+🔫 **Barcode Bash Launcher** — a barcode gun that runs bash scripts. Because why type commands when you can *beep* them?
